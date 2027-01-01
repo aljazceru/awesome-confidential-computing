@@ -33,7 +33,6 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [Intel TDX](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html)
 * [NVIDIA H100/H200 Confidential Computing](https://www.nvidia.com/en-us/data-center/solutions/confidential-computing/)
 * [RISC-V CoVE (Confidential VM Extension)](https://github.com/riscv-non-isa/riscv-ap-tee)
-* [Arm Trusted Firmware RMM (Realm Management Monitor)](https://github.com/TF-RMM/tf-rmm) - Open-source reference implementation of the Arm CCA Realm Management Monitor specification.
 
 ## Operating System with CC support
 
@@ -69,6 +68,7 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [AWS Nitro Enclaves CLI](https://github.com/aws/aws-nitro-enclaves-cli) - Official tooling for building, running, and managing AWS Nitro Enclaves.
 * [Tinfoil CVM Image](https://github.com/tinfoilsh/cvmimage) - Reproducible confidential VM image builder for AMD SEV-SNP and Intel TDX workloads.
 * [Kettle](https://github.com/confidential-dot-ai/kettle) - Tooling to build and verify attested software packages with cryptographically signed SLSA provenance.
+* [Arm Trusted Firmware RMM (Realm Management Monitor)](https://github.com/TF-RMM/tf-rmm) - Open-source reference implementation of the Arm CCA Realm Management Monitor specification.
 
 
 ## Attestation
