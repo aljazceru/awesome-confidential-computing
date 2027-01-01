@@ -29,7 +29,6 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [ARM TrustZone](https://www.arm.com/technologies/trustzone-for-cortex-a)
 * [ARM Confidential Compute Architecture (CCA)](https://www.arm.com/architecture/security-features/arm-confidential-compute-architecture)
 * [IBM Secure Execution](https://www.ibm.com/docs/en/linux-on-systems?topic=linux-components)
-* [IBM PEF](https://developer.ibm.com/articles/l-support-protected-computing/)
 * [Intel SGX](https://www.intel.in/content/www/in/en/architecture-and-technology/software-guard-extensions.html)
 * [Intel TDX](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html)
 * [NVIDIA H100/H200 Confidential Computing](https://www.nvidia.com/en-us/data-center/solutions/confidential-computing/)
@@ -60,6 +59,16 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [Openenclave SDK](https://github.com/openenclave/openenclave)
 * [Veracruz](https://github.com/veracruz-project/veracruz)
 * [Hypervisor (ARM64 S-EL2 SPMC)](https://github.com/willamhou/hypervisor) - ARM64 Type-1 bare-metal hypervisor and S-EL2 SPMC in no_std Rust. Implements FF-A v1.1 memory sharing with Stage-2 PTE page ownership tracking (pKVM-compatible), manages Secure Partitions at S-EL1, and coexists with pKVM at NS-EL2
+* [COCONUT-SVSM](https://github.com/coconut-svsm/svsm) - Secure VM Service Module for AMD SEV-SNP providing vTPM and privileged guest services inside the TEE.
+* [Contrast](https://github.com/edgelesssys/contrast) - Open-source confidential containers deployment and attestation framework for Kubernetes.
+* [Confidential Kubernetes (C8s)](https://github.com/confidential-dot-ai/confidential-kubernetes) - Runs Kubernetes workloads confidentially and verifiably inside TEEs with attested routing.
+* [virtee/sev](https://github.com/virtee/sev) - Rust library for AMD SEV and SEV-SNP guest and host management.
+* [virtee/snpguest](https://github.com/virtee/snpguest) - CLI utility for requesting and verifying AMD SEV-SNP attestation reports from inside a guest VM.
+* [OpenVMM & OpenHCL](https://github.com/microsoft/openvmm) - Modular Rust VMM and paravisor supporting confidential VMs across AMD SEV-SNP and Intel TDX.
+* [AWS Nitro Enclaves CLI](https://github.com/aws/aws-nitro-enclaves-cli) - Official tooling for building, running, and managing AWS Nitro Enclaves.
+* [Tinfoil CVM Image](https://github.com/tinfoilsh/cvmimage) - Reproducible confidential VM image builder for AMD SEV-SNP and Intel TDX workloads.
+* [Kettle](https://github.com/confidential-dot-ai/kettle) - Tooling to build and verify attested software packages with cryptographically signed SLSA provenance.
+* [Arm Trusted Firmware RMM (Realm Management Monitor)](https://github.com/TF-RMM/tf-rmm) - Open-source reference implementation of the Arm CCA Realm Management Monitor specification.
 
 
 ## Attestation
@@ -75,6 +84,22 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [Intel Trust Authority](https://www.intel.com/content/www/us/en/security/trust-authority.html)
 * [Veraison - Open source attestation verification (CCC project)](https://github.com/veraison)
 * [Keylime - TPM-based remote attestation (CNCF project)](https://github.com/keylime/keylime)
+* [Entity Attestation Token (EAT) – RFC 9711](https://www.rfc-editor.org/rfc/rfc9711.html) - IETF RATS standard for CBOR/JSON-encoded attestation claims.
+* [Using Attestation in TLS/DTLS (IETF Draft)](https://datatracker.ietf.org/doc/draft-fossati-tls-attestation/) - Specification for binding remote attestation evidence into TLS/DTLS handshakes (RA-TLS).
+* [NVIDIA nvTrust](https://github.com/NVIDIA/nvtrust) - Official open-source attestation SDK and verifiers for NVIDIA Hopper and Blackwell Confidential Computing GPUs.
+* [go-nvtrust](https://github.com/confidentsecurity/go-nvtrust) - Independent Go implementation of NVIDIA GPU and NVSwitch confidential computing attestation verification.
+* [Intel DCAP](https://github.com/intel/confidential-computing.tee.dcap) - Intel Data Center Attestation Primitives for SGX and TDX quote generation and verification.
+* [Intel TDX Workload Attestation](https://github.com/IntelLabs/tdx-workload-attestation) - Rust library for attesting VM workloads running inside Intel TDX environments.
+* [CCC Certifier Framework](https://github.com/ccc-certifier-framework/certifier-framework-for-confidential-computing) - Confidential Computing Consortium framework for cross-platform remote attestation and policy verification.
+* [go-tdx-guest](https://github.com/google/go-tdx-guest) - Go library and CLI for interacting with `/dev/tdx-guest` and verifying Intel TDX quotes.
+* [go-sev-guest](https://github.com/google/go-sev-guest) - Go library and CLI for interacting with `/dev/sev-guest` and verifying AMD SEV-SNP reports.
+* [AWS Nitro Enclaves NSM API](https://github.com/aws/aws-nitro-enclaves-nsm-api) - Rust library for interacting with the Nitro Secure Module to request signed attestation documents.
+* [rust-ccatoken](https://github.com/veraison/rust-ccatoken) - Rust implementation of the Arm CCA attestation token format from Veraison.
+* [reticle](https://github.com/prem-research/reticle) - Open-source hardware attestation stack covering AMD SEV-SNP, Intel TDX, and NVIDIA GPU verification.
+* [attestation-rs](https://github.com/confidential-dot-ai/attestation-rs) - Rust library for generating and verifying TEE attestation evidence across hardware platforms.
+* [attestation-doc-validation](https://github.com/evervault/attestation-doc-validation) - Rust crate for validating TEE remote attestation documents (AWS Nitro Enclaves).
+* [attested-tls-proxy](https://github.com/flashbots/attested-tls-proxy) - Reverse HTTP proxy enabling standard clients and servers to communicate over remote-attested TLS.
+* [TEErminator](https://github.com/confidential-dot-ai/TEErminator) - Localhost proxy that verifies and enforces session-scoped TEE attestation bound to upstream TLS.
 
 ## Confidential AI
 
@@ -88,6 +113,16 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [dstack](https://github.com/Dstack-TEE/dstack)
 * [Confidential AI - Private, verifiable AI inference, agents, and training. Hosted and self-hosted.](https://confidential.ai)
 * [venice-e2ee-proxy](https://github.com/AxLabs/venice-e2ee-proxy) - Run-it-locally proxy that adds end-to-end encryption to Venice.ai API calls. Plug any OpenAI-compatible agent or software without changes — requests are encrypted with verified TEE attestation (Intel TDX + NVIDIA GPU).
+* [ConfidentialInference.net](https://confidentialinference.net/) - Independent live attestation directory and verification tracker for confidential AI inference providers.
+* [Maple](https://github.com/MaplePrivacyLabs/Maple) - Open-source end-to-end encrypted private AI chat running inside AWS Nitro Enclaves.
+* [NEAR AI Cloud API](https://github.com/nearai/cloud-api) - Open-source Rust OpenAI-compatible API powering TEE-verifiable AI inference on NEAR AI Cloud.
+* [Chutes](https://chutes.ai/) - Serverless GPU inference network offering Intel TDX and NVIDIA Confidential Computing deployments.
+* [Redpill](https://redpill.ai/) - Confidential AI router and inference platform built on dstack and hardware-attested TEEs.
+* [PPQ](https://ppq.ai/) - Privacy-focused AI API offering TEE-attested confidential inference endpoints.
+* [Private AI Gateway](https://github.com/Dstack-TEE/private-ai-gateway) - Open-source verifiable gateway and proxy for attested confidential inference on dstack.
+* [Tinfoil CLI](https://github.com/tinfoilsh/tinfoil-cli) - CLI for verifying Tinfoil enclave attestations and running a locally verified inference proxy.
+* [Neocloud in a Box](https://github.com/Lore-Hex/token-exchange-neocloud-in-a-box) - Open-source confidential GPU inference cloud stack combining Intel TDX and NVIDIA Confidential Computing.
+* [Confident Compute (OpenPCC)](https://github.com/confidentsecurity/confidentcompute) - Open-source ComputeNode implementation for the Open Private Cloud Compute (OpenPCC) confidential inference architecture.
 
 
 ## Security Threats and Vulnerabilities
@@ -101,6 +136,8 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 ### Attack Surveys and Analysis
 * [A Survey of RISC-V Secure Enclaves and TEE Vulnerabilities (2025)](https://www.mdpi.com/2079-9292/14/21/4171)
 * [TEE Security Analysis - Trust Issues in Execution Environments](https://libroot.org/posts/trusted-execution-environments)
+* [Early Attestation Considered Very Harmful (2026)](https://github.com/muhammad-usama-sardar/intra-handshake-fail) - Analysis and PoC for intra-handshake RA-TLS vulnerabilities (CVE-2026-100833, CVE-2026-108265) in early-attestation designs.
+* [SparSEEty: Extracting Tokens from Sparsity-Exploiting LLM Serving Systems (2026)](https://arxiv.org/abs/2608.02995) - Deterministic side-channel token extraction against sparse confidential LLM serving systems.
 
 ## Products and Offerings
 
@@ -110,6 +147,7 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [AWS Confidential Computing Offerings](https://docs.aws.amazon.com/enclaves/latest/user/nitro-enclave.html)
 * [Red Hat Confidential Containers](https://www.redhat.com/en/blog/learn-about-confidential-containers)
 * [ISV Offerings](https://www.ventureradar.com/keyword/Confidential%20Computing)
+* [Google Cloud Confidential Space](https://cloud.google.com/confidential-computing/confidential-space/docs/confidential-space-overview) - Attested confidential VM environment for multi-party data collaboration and AI workloads on GCP.
 
 ### Market and Adoption Studies
 * [CCC / Linux Foundation Study on Confidential Computing Adoption](https://confidentialcomputing.io/resources/white-papers-reports/)
@@ -127,6 +165,15 @@ Source: [Understanding a confidential computing solution](https://bit.ly/cc-solu
 * [Confidential Computing across Edge-to-Cloud for ML: A Survey](http://arxiv.org/abs/2307.16447)
 * [Privacy-Preserving Decentralized AI with Confidential Computing](https://arxiv.org/html/2410.13752v1)
 * [Efficient Privacy-Preserving ML with Lightweight TEE (PETS 2024)](https://petsymposium.org/popets/2024/popets-2024-0119.pdf)
+* [Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs (2026)](https://arxiv.org/abs/2608.26575)
+* [The Serialized Bridge: Understanding and Recovering LLM Serving Performance under Blackwell GPU Confidential Computing (2026)](https://arxiv.org/abs/2606.23969)
+* ["They don't care about this": A Systematic Study of TEE Build Reproducibility in the Wild (2026)](https://arxiv.org/abs/2609.11411)
+* [AMD SEV-SNP: A Confidential Computing Primer (2026)](https://arxiv.org/abs/2608.04039)
+* [NACRE: Rethinking Confidential Containers through Native Architectural Support (2026)](https://arxiv.org/abs/2609.03849)
+* [EnclaveX: End-to-End Confidential AI with CPU/GPU TEEs (2026)](https://arxiv.org/abs/2606.31408)
+* [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference (2026)](https://arxiv.org/abs/2612.25731)
+* [BOLT-KV: Rethinking KV Movement in Confidential LLM Serving (2026)](https://arxiv.org/abs/2612.22447)
+* [Nested Virtualization for Arm CCA (2026)](https://arxiv.org/abs/2612.14153)
 
 ## Misc
 
